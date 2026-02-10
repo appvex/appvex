@@ -1,54 +1,80 @@
 # Hi there, I'm Mahdi! 👋
 
-### 🚀 Senior Mobile Developer | Flutter & Kotlin Expert
-**Building Modern Android & iOS Applications**
+### 🚀 Mobile Engineer | Flutter & Kotlin Expert
+**Building Scalable & Modern Android/iOS Applications**
 
-I am a passionate **Mobile Application Developer** based in **Isfahan, Iran 🇮🇷**. I specialize in building high-quality, scalable, and modern mobile apps using **Flutter (Cross-Platform)** and **Native Android (Kotlin / Jetpack Compose)**.
+I am a passionate **Mobile Application Developer** based in **Isfahan, Iran 🇮🇷**. I specialize in architecting high-performance mobile solutions using **Flutter (Cross-Platform)** and **Native Android (Kotlin / Jetpack Compose)**.
 
-Whether it's a complex **E-commerce platform**, a **Service-based app**, or a **Utility tool**, I turn ideas into polished, user-friendly products.
+With a strong focus on **Clean Architecture**, **Dependency Injection**, and **State Management**, I build apps that are not just beautiful, but also robust and maintainable.
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🛠️ Technical Arsenal
 
-**Languages & Core:**
+**💻 Languages:**
 <p align="left">
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 </p>
 
-**Frameworks & Tools:**
+**📱 Mobile Frameworks:**
 <p align="left">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android%20SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+</p>
+
+**🏗️ Architecture & State Management:**
+<p align="left">
+  <img src="https://img.shields.io/badge/BLoC-Pattern-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GetX-Red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Hilt-Dependency_Injection-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Dagger-2-gray?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Clean%20Architecture-black?style=for-the-badge" />
+</p>
+
+**🌐 Networking & Database:**
+<p align="left">
+  <img src="https://img.shields.io/badge/Retrofit-Square-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Ktor-Client-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Dio-Flutter-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Room%20DB-SQLite-lightgrey?style=for-the-badge" />
+</p>
+
+**⚙️ Tools & Design:**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" />
 </p>
 
 ---
 
 ### 💼 What I Do
 
-*   📱 **Cross-Platform Development:** creating seamless apps for Android & iOS with **Flutter**.
-*   🤖 **Native Android Engineering:** utilizing **Kotlin** and **Jetpack Compose** for top-tier performance.
-*   🛒 **App Solutions:** E-commerce, Delivery, Social Media, and Utility Apps.
-*   🎨 **Modern UI/UX:** Implementing Material Design 3 and Cupertino styles.
-*   🔌 **Backend Integration:** REST API, Database (Room/SQLite), and Cloud connectivity.
+*   📱 **Cross-Platform Magic:** Developing complex apps with **Flutter** using **BLoC/GetX** for state management.
+*   🤖 **Native Excellence:** creating robust Android apps with **Kotlin**, **Jetpack Compose**, and **Hilt**.
+*   🔌 **Backend Integration:** Expert in handling APIs with **Retrofit**, **Ktor**, and **Dio**.
+*   ☁️ **Cloud & Data:** Real-time data sync with **Firebase** and local caching with **Room**.
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" alt="Mahdi's Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=appvex&show_icons=true&theme=radical&count_private=true" alt="Mahdi's Stats" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=appvex&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ---
 
-### 📫 Let's Connect!
+### 📫 Connect with Me
 
-Open for freelance projects and job opportunities in **Isfahan** or **Remote**.
+Ready to bring your idea to life? Let's talk!
 
 <p align="left">
   <a href="mailto:mahdi0996070@gmail.com">
