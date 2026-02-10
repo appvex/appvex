@@ -65,11 +65,9 @@ With a strong focus on **Clean Architecture**, **Dependency Injection**, and **S
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=appvex&show_icons=true&theme=radical&count_private=true" alt="Mahdi's Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=appvex&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=appvex&show_icons=true" alt="Mahdi's Stats" />
 </p>
-
+>
 
 ---
 
