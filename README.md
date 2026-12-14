@@ -63,6 +63,16 @@ With a strong focus on **Clean Architecture**, **Dependency Injection**, and **S
 
 ---
 
+---
+
+### 📌 Featured Projects
+
+| Project | What it is |
+|---|---|
+| **[app_feedback](https://github.com/appvex/app_feedback)** | Bilingual (English/فارسی) Flutter feedback screen — animated rating face, live-recolouring card, full RTL mirroring. |
+| **[Compose-MVP-ToDo](https://github.com/appvex/Compose-MVP-ToDo)** | Android to-do list built with Kotlin and Jetpack Compose on MVP architecture. |
+| **[AppPrice-Gold-FX](https://github.com/appvex/AppPrice-Gold-FX)** | Real-time gold, currency and market rates on Android with REST API integration. |
+
 ### 📫 Connect with Me
 
 Ready to bring your idea to life? Let's talk!
